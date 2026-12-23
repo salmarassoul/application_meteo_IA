@@ -418,11 +418,3 @@ else:
             res["X"].T.rename(columns={0: "Valeur"}).astype(str),
             use_container_width=True,
         )
-
-    st.markdown(
-        "<p class='note'>Repères de quantité indicatifs : moins de 1 mm négligeable, "
-        "1 à 5 mm faible, 5 à 15 mm modérée, 15 à 30 mm forte, plus de 30 mm très forte. "
-        "Les modèles sont entraînés sur des stations australiennes (WeatherAUS) : "
-        "les résultats ne constituent pas une validation sur des stations sénégalaises.</p>",
-        unsafe_allow_html=True,
-    )
