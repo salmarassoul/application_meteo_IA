@@ -98,7 +98,7 @@ CSS = """
 }
 [data-testid="stSidebar"] input,
 [data-testid="stSidebar"] [data-baseweb="select"] * {
-    color: #12304F !important;
+    color: #FFFFFF !important;
 }
 [data-testid="stSidebar"] [data-testid="stExpander"] {
     border: 1px solid rgba(255, 255, 255, 0.25);
